@@ -1,0 +1,5 @@
+tmp/
+*.compressed_*.pdf
+split_pdf_per_page.rb
+split_and_upload.sh
+SPLIT_AND_UPLOAD.md
